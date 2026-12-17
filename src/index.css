@@ -1117,7 +1117,7 @@ button:disabled {
 
 @media (max-width: 480px) {
   .puzzle-grid {
-    gap: 8px;
+    gap: 6px;
   }
 }
 
@@ -1503,4 +1503,42 @@ button:disabled {
 
 .modal-actions .btn {
   width: 100%;
+}
+
+@media (max-width: 480px) {
+  .screen-scroll {
+    padding: 4px 14px 0;
+  }
+
+  .game-dock {
+    padding: 6px 14px calc(6px + env(safe-area-inset-bottom));
+  }
+
+  .game-dock .game-subbar {
+    margin-bottom: 6px;
+    gap: 6px;
+  }
+
+  .game-dock .tray-header {
+    margin-bottom: 6px;
+  }
+
+  .tray-grid {
+    gap: 6px;
+  }
+
+  .number-tile--tray,
+  .tray-slot-used {
+    aspect-ratio: 1.5;
+    border-radius: 12px;
+  }
+
+  .tray-grid--ten .number-tile--tray,
+  .tray-grid--ten .tray-slot-used {
+    aspect-ratio: 1.2;
+  }
+
+  .puzzle-board-card {
+    padding: 10px;
+  }
 }
